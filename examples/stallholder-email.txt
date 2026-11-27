@@ -1,0 +1,53 @@
+PASAR MALAM MERDEKA
+
+Jalan Merdeka, Kota Harapan · Saturday 28 November 2026
+
+HELLO, {{first_name}}
+
+Twelve stalls, one lantern-lit night. Sate smoke, martabak butter, es cendol ice and wedang jahe steam, all on one street, all from one market file. Nine stalls have paid their pitch fee and are confirmed, three still owe it, and every holder gets the same assignment: a stall number, a setup time, a power allocation and the rules, in the email, on the page and on the printed permit.
+
+12 stalls · 9 confirmed · 3 fees due · Rp 1.625.000 in pitch fees
+
+Fees due: 3 stalls, pay before 16:30 or the stall goes to the waiting list
+
+Stall 4, Es Cendol Dewi, Dewi Lestari, Rp 100.000. Es cendol, Rp 12.000.
+
+Stall 7, Pisang Goreng Mas Rudi, Rudi Hartono, Rp 100.000. Pisang goreng, Rp 10.000.
+
+Stall 11, Ayam Geprek Mas Fajar, Fajar Nugroho, Rp 150.000. Ayam geprek, Rp 18.000.
+
+The market charges no late fee on top of the pitch fee. A stall whose fee is due trades on a promise, and promises end at 16:30.
+
+THE TWELVE STALLS
+
+Stall | Dish | Price | Setup | Status
+1. Sate Pak Budi | Sate ayam | Rp 25.000 | 15:30 | confirmed
+2. Nasi Goreng Sari Rasa | Nasi goreng | Rp 20.000 | 15:00 | confirmed
+3. Martabak Bang Agus | Martabak manis | Rp 30.000 | 15:30 | confirmed
+4. Es Cendol Dewi | Es cendol | Rp 12.000 | 16:00 | fee due
+5. Bakso Pak Joko | Bakso | Rp 18.000 | 15:00 | confirmed
+6. Gado-Gado Bu Ratna | Gado-gado | Rp 15.000 | 16:00 | confirmed
+7. Pisang Goreng Mas Rudi | Pisang goreng | Rp 10.000 | 15:30 | fee due
+8. Soto Ayam Bu Maya | Soto ayam | Rp 22.000 | 15:00 | confirmed
+9. Kerak Telor Betawi | Kerak telor | Rp 25.000 | 15:30 | confirmed
+10. Klepon Mbak Sinta | Klepon | Rp 8.000 | 16:30 | confirmed
+11. Ayam Geprek Mas Fajar | Ayam geprek | Rp 18.000 | 15:30 | fee due
+12. Wedang Jahe Pak Slamet | Wedang jahe | Rp 10.000 | 16:00 | confirmed
+
+THE MARKET RULES
+
+1. Set up by your setup time, not a minute later: the lanterns go on at 17:00 and the street opens with them.
+2. Cook only what your permit lists. A second dish needs a second permit, and the market office closes at 16:00.
+3. Power is allocated, not unlimited: stay inside your watts, and no generator hums on the street after 17:00.
+4. The pitch fee is paid before the night starts. A stall whose fee is due trades on a promise, and promises end at 16:30.
+5. Leave the pitch as you found it. The street sweepers start at 23:15, and they remember who left the oil.
+
+The lanterns go on at 17:00 and the street opens with them. Arrive at your setup time, not at opening, so the street is ready before the first visitor walks in.
+
+See your stall (https://pasarmalam.example/stalls)
+
+Pasar Malam Merdeka · Jalan Merdeka, Kota Harapan · Saturday 28 November 2026, 17:00 to 23:00 · Twelve stalls, one lantern-lit night
+
+One market file rendered this, stallholder email, market page, stall permits and dish cards, with Hyper Elements.
+
+You receive stall assignments because you hold a stall at Pasar Malam Merdeka. Unsubscribe ({{unsubscribe_url}})
