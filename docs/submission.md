@@ -1,4 +1,4 @@
-# Competition submission, PASAR MALAM (to be posted 28 Nov 2026)
+# Competition submission, PASAR MALAM — POSTED 28 Nov 2026 as Discussion #386: https://github.com/hyper-elements/hyper-elements/discussions/386
 
 Target: GitHub Discussions, **Challenge Submissions** in `hyper-elements/hyper-elements`
 Repository: https://github.com/dunoil/pasar-malam
